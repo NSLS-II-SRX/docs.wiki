@@ -20,11 +20,20 @@ Enter your scan parameters in the CSS GUI (note: all checked scans will be execu
 `BlueSky@SRX [1]: RE(hf2dxrf_ioc(numrois=3))`
 
 ### How do I launch a XANES scan?
+**Method 1:**
+
 Use the following command with an appropriate energy range and increment for your sample.  Aliases and calculations are allowed in the intervals provided to the scan.
 
 `BlueSky@SRX [1]: Fe_K = 7112.0`
 
 `BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1))`
+
+**Method 2:**
+
+Enter your scan parameters in the CSS GUI (note: all checked scans will be executed.):
+<screenshot here>
+
+`BlueSky@SRX [1]: RE(hfxanes_ioc(roinum=1))`
 
 ### The signal is weak.  What can I do?
 Check the pointing of the x-ray beam entering the focusing mirrors:
