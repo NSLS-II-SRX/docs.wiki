@@ -1,0 +1,43 @@
+### How do I start Bluesky?
+In the terminal window, type: `bsui`.
+
+### How do I change energy?
+Changing energy at SRX requires a coordinated movement of our insertion device--an undulator--and our Si(111) double-crystal monochromator (DCM).  The photon energy is changed by typing the following at the ‘Bluesky’ prompt:
+
+`BlueSky@SRX [1]: energy.move(8)`
+
+`BlueSky@SRX [2]: peakup_dcm()`
+
+### How do I launch an XRF map?
+**Method 1:**
+
+`BlueSky@SRX [1]: RE(hf2dxrf(xstart=27.300, xstepsize=0.001, xnumstep=10, ystart=24.000, ystepsize=0.001, ynumstep=10, acqtime=1.0, numrois=3)`
+
+**Method 2:**
+Enter your scan parameters in the CSS GUI (note: all checked scans will be executed.):
+<screenshot here>
+
+`BlueSky@SRX [1]: RE(hf2dxrf_ioc(numrois=3))`
+
+### How do I launch a XANES scan?
+Use the following command with an appropriate energy range and increment for your sample.  Aliases and calculations are allowed in the intervals provided to the scan.
+
+`BlueSky@SRX [1]: Fe_K = 7112.0`
+
+`BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1))`
+
+### The signal is weak.  What can I do?
+Check the pointing of the x-ray beam entering the focusing mirrors:
+
+`BlueSky@SRX [1]: retune_undulator()`
+
+`BlueSky@SRX [2]: peakup_dcm()`
+
+
+### There is too much signal.  What can I do?
+Use the ‘detune’ keyword:
+
+`BlueSky@SRX [1]: Fe_K = 7112.0`
+
+`BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1, detune = 0.080))`
+
