@@ -1,4 +1,5 @@
 # The experimental interface
-## The graphical user interface
-### CSS
-## The command line
+## The SRX Control System Studio (CSS) home screen
+![SRX home screen example](https://github.com/NSLS-II-SRX/docs/blob/master/_static/home-screen-20170323.png)
+
+## The Bluesky user interface at SRX
