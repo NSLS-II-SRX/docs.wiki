@@ -33,9 +33,15 @@ The only motor that should be touched here is the 'SDD X' stage which controls t
 Accessible from the Home screen through the "XRF Scans" button:
 ![XRF scan GUI example](https://github.com/NSLS-II-SRX/docs/raw/master/_static/scan-broker-example.png)
 
+Enter the parameters for your scans here.  Each "checked" scan will run after the Bluesky command is invoked.  The scans will run in order and higher numbered scans may be queued by checking them while earlier scans are running.
+
 ### XANES Scanning
 Accessible from the Home screen through the "XANES Scans" button:
 ![XANES GUI example](https://github.com/NSLS-II-SRX/docs/raw/master/_static/scan-broker-xanes-example.png)
 
+Enter the parameters for your scans here.  Each "checked" scan will run after the Bluesky command is invoked.  The scans will run in order and higher numbered scans may be queued by checking them while earlier scans are running.  _Make sure that the calculated parameters, especially the number of points is reasonable!_
+
 ## The Bluesky user interface at SRX
 ![bluesky screen shot with plots](https://github.com/NSLS-II-SRX/docs/blob/master/_static/bluesky-screenshot-example.png)
+
+Bluesky is a command-line-based user interface that we use to control our scans.  Basic usage can be seen above and on the FAQ page.  A history of all commands typed is maintained and can be accessed by using the 'up' arrow.  Command line completion can be accessed using the 'tab' key.
