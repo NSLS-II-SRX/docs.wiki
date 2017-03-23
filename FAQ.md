@@ -10,6 +10,7 @@ Changing energy at SRX requires a coordinated movement of our insertion device--
 
 ### How do I launch an XRF map?
 **Method 1:**
+
 Type:
 
 `BlueSky@SRX [1]: RE(hf2dxrf(xstart=27.300, xstepsize=0.001, xnumstep=10, ystart=24.000, ystepsize=0.001, ynumstep=10, acqtime=1.0, numrois=3)`
@@ -34,7 +35,9 @@ Use the following command with an appropriate energy range and increment for you
 **Method 2:**
 
 Enter your scan parameters in the CSS GUI (note: all checked scans will be executed.):
-<screenshot here>
+![xanes scan broker example](https://github.com/NSLS-II-SRX/docs/blob/master/_static/scan-broker-xanes-example.png)
+
+and type:
 
 `BlueSky@SRX [1]: RE(hfxanes_ioc(roinum=1))`
 
