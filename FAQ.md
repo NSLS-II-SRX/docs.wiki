@@ -16,6 +16,7 @@ Type:
 `BlueSky@SRX [1]: RE(hf2dxrf(xstart=27.300, xstepsize=0.001, xnumstep=10, ystart=24.000, ystepsize=0.001, ynumstep=10, acqtime=1.0, numrois=3)`
 
 **Method 2:**
+
 Enter your scan parameters in the CSS GUI (note: all checked scans will be executed.):
 ![scan broker window](https://github.com/NSLS-II-SRX/docs/blob/master/_static/scan-broker-example.png)
 
