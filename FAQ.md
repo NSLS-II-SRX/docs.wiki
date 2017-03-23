@@ -11,7 +11,7 @@ Changing energy at SRX requires a coordinated movement of our insertion device--
 ### How do I launch an XRF map?
 **Method 1:**
 
-Type:
+Use the following command with an appropriate starting point, step size, and number of steps for your sample.  Aliases and calculations are allowed in the intervals provided to the scan.
 
 `BlueSky@SRX [1]: RE(hf2dxrf(xstart=27.300, xstepsize=0.001, xnumstep=10, ystart=24.000, ystepsize=0.001, ynumstep=10, acqtime=1.0, numrois=3)`
 
