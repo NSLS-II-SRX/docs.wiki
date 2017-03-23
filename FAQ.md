@@ -16,7 +16,7 @@ Changing energy at SRX requires a coordinated movement of our insertion device--
 **Method 2:**
 Enter your scan parameters in the CSS GUI (note: all checked scans will be executed.):
 <screenshot here>
-
+![scan broker window](https://github.com/NSLS-II-SRX/docs/blob/master/_static/scan-broker-example.png)
 `BlueSky@SRX [1]: RE(hf2dxrf_ioc(numrois=3))`
 
 ### How do I launch a XANES scan?
