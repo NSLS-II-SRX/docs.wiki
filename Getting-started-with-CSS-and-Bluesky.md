@@ -4,3 +4,4 @@
 
 ## The Bluesky user interface at SRX
 ![bluesky screen shot with plots](https://github.com/NSLS-II-SRX/docs/blob/master/_static/bluesky-screenshot-example.png)
+![XRF scan GUI example](https://github.com/NSLS-II-SRX/docs/raw/master/_static/scan-broker-example.png)
