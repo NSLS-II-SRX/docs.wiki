@@ -47,14 +47,15 @@ Enter the parameters for your scans here.  Each "checked" scan will run after th
 Bluesky is a command-line-based user interface that we use to control our scans.  Basic usage can be seen above and on the FAQ page.  A history of all commands typed is maintained and can be accessed by using the 'up' arrow.  Command line completion can be accessed using the 'tab' key.  Typing a partial command followed by a '?' will provide help:
 
 `BlueSky@SRX [1]: RE(hfxanes_ioc?`
-`Signature: hfxanes_ioc(waittime=None, samplename=None, filename=None, erange=[], estep=[], struck=True, align=False, harmonic=None, correct_c2_x=True, delaytime=0.0, detune=None, acqtime=None, roinum=1, shutter=True, fluor=True)`
-`Docstring:`
-`invokes hf2dxrf repeatedly with parameters provided separately.`
-    `waittime                [sec]       time to wait between scans`
-    `shutter                 [bool]      scan controls shutter`
-    `struck                  [bool]      use scaler for I_0`
-    `align                   [bool]      optimize beam location on each scan`
-    `roinum                  [1,2,3]     ROI number for data output`
-`File:      ~/.ipython/profile_collection/startup/91-xanessetup-new.py`
-`Type:      function`
+'Signature: hfxanes_ioc(waittime=None, samplename=None, filename=None, erange=[], estep=[], struck=True, align=False, harmonic=None, correct_c2_x=True, delaytime=0.0, detune=None, acqtime=None, roinum=1, shutter=True, fluor=True)
+
+Docstring:
+invokes hf2dxrf repeatedly with parameters provided separately.
+    waittime                [sec]       time to wait between scans
+    shutter                 [bool]      scan controls shutter
+    struck                  [bool]      use scaler for I_0
+    align                   [bool]      optimize beam location on each scan
+    roinum                  [1,2,3]     ROI number for data output
+File:      ~/.ipython/profile_collection/startup/91-xanessetup-new.py
+Type:      function`
 
