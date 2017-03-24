@@ -48,6 +48,8 @@ Bluesky is a command-line-based user interface that we use to control our scans.
 
 `BlueSky@SRX [1]: RE(hfxanes_ioc?`
 
+**X-RAY ENERGY**
+
 You may change the x-ray photon energy:
 
 `BlueSky@SRX [2]: energy.move(7.2)`
@@ -58,7 +60,9 @@ You may change the x-ray photon energy:
 
 where the photon energy may be specified in either eV or keV.  When changing the energy by more than a few hundred eV, it is best practice to issue the 'peakup_dcm()' command, which automatically checks the trajectory of the x-rays coming into the D Hutch(This command will open the shutter and leave it open, so it is helpful to change the energy when looking at a non-radiation-sensitve portion of your sample.).  
 
-ROIs for the SDD may be set on the command line:
+**SETTING ENERGY ROIS**
+
+ROIs for the SDD may be set in the GUI as described above or on the command line:
 
 `BlueSky@SRX [1]: setroi(2,'Zn','ka1')`
 
@@ -71,6 +75,8 @@ if no edge is specified, the highest energy edge accessible at the current energ
 `BlueSky@SRX [1]: setroi(1,'Fe')`
 
 ROI1 set for Fe-ka1 edge.
+
+**SCANNING**
 
 Scans are accomplished by passing a helper function to the "Run Engine":
 
