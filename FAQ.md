@@ -42,6 +42,9 @@ and type:
 
 `BlueSky@SRX [1]: RE(hfxanes_ioc(roinum=1))`
 
+### There is no signal.  What can I do?
+Make sure that the shutters are open.  Check the status of these on either the hutch or in the top right-hand corner of the SRX CSS Home screen.
+
 ### The signal is weak.  What can I do?
 Check the pointing of the x-ray beam entering the focusing mirrors:
 
