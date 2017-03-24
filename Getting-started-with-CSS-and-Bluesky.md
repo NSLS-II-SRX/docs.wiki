@@ -65,7 +65,6 @@ where the photon energy may be specified in either eV or keV.  When changing the
 ROIs for the SDD may be set in the GUI as described above or on the command line:
 
     BlueSky@SRX [1]: setroi(2,'Zn','ka1')
-
     ROI2 set for Zn-ka1 edge.
 
 if no edge is specified, the highest energy edge accessible at the current energy is selected:
@@ -73,7 +72,6 @@ if no edge is specified, the highest energy edge accessible at the current energ
     BlueSky@SRX [1]: energy.move(7300)
 
     BlueSky@SRX [1]: setroi(1,'Fe')
-
     ROI1 set for Fe-ka1 edge.
 
 **SCANNING**
