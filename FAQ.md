@@ -83,7 +83,18 @@ The raw data is collected and stored in the beamline database; however, user fri
 `/nfs/xf05id1/userdata/<NSLS-II user cycle>/<SAF number>_<PI surname>`.  For example, `/nfs/xf05id1/userdata/2017_cycle1/301032_Thieme`.
 
 ### How do I analyze my data?
+**XRF**
 
-For XRF data, we recommend the NSLS-II-developed package [pyXRF](https://github.com/NSLS-II/PyXRF).
+For XRF data, we recommend the NSLS-II-developed package [pyXRF](https://github.com/NSLS-II/PyXRF).  To prepare your data for this, navigate to your data directory and start an ipython session:
+    cd /nfs/xf05id1/userdata/2017_cycle1/301032_Thieme
+    source activate pyxrf
+    ipython
+    In [1]: from pyxrf.api import *
+    In [2]: make_hdf(<scan number or uid>,file=<filename>)
+where the <scan number or uid> is the identifier reported earlier from Bluesky and <filename> is chosen by the user to have some special relationship to the data.
 
-The XANES/EXAFS text files that are produced at the beamline can be used with [Athena](https://bruceravel.github.io/demeter/) and [SIXPACK](https://www.sams-xrays.com/sixpack).
+The resulting HDF5 file can be loaded into pyXRF.
+
+**XANES**
+
+The XANES/EXAFS text files that are produced at the beamline can be used with [Athena](https://bruceravel.github.io/demeter/) and [SIXPACK](https://www.sams-xrays.com/sixpack).  Athena can be started by typing `dathena` into a terminal window on the analysis computer.
