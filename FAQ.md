@@ -60,6 +60,10 @@ Use the ‘detune’ keyword:
 
 `BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1, detune = 0.080))`
 
+### The sample stages are not reliable/take a very long time to settle into position.  What can I do?
+
+If the sample stages are bumped during sample changes or compressed air pressure is lost, they may lose encoder counts or become "dephased," meaning that the drive pulses do not properly actuate the stage.  In this case, one may re-phase and re-home the stages.  The complete procedure is accomplished through the pink box on the right-hand side of the SRX CSS Home screen. The order for using these should be as follows: "Phase motors", home Y, move Y to 2 mm, home X.  Be very careful when re-phasing the motors as they may 'jump'.  Delicate samples should be removed and check the set-up for possible collisions .  The motors may be re-homed without re-phasing them, if needed.
+
 ### Where is my data?
 The raw data is collected and stored in the beamline database; however, user friendly data should be found here:
 `/nfs/xf05id1/userdata/<NSLS-II user cycle>/<SAF number>_<PI surname>`.  For example, `/nfs/xf05id1/userdata/2017_cycle1/301032_Thieme`.
