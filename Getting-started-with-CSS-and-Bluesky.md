@@ -56,6 +56,17 @@ You may change the x-ray photon energy:
 
 where the photon energy may be specified in either eV or keV.  When changing the energy by more than a few hundred eV, it is best practice to issue the 'peakup_dcm()' command, which automatically checks the trajectory of the x-rays coming into the D Hutch(This command will open the shutter and leave it open, so it is helpful to change the energy when looking at a non-radiation-sensitve portion of your sample.).  
 
+ROIs for the SDD may be set on the command line:
+
+`BlueSky@SRX [1]: setroi(2,'Zn','ka1')`
+ROI2 set for Zn-ka1 edge.
+
+if no edge is specified, the highest energy edge accessible at the current energy is selected:
+
+`BlueSky@SRX [1]: energy.move(7300)`
+`BlueSky@SRX [1]: setroi(1,'Fe')`
+ROI1 set for Fe-ka1 edge.
+
 Scans are accomplished by passing a helper function to the "Run Engine":
 
 `BlueSky@SRX [5]: RE(hf2dxrf(xstart=25, xnumstep=10, xstepsize=0.001, ystart=20, ynumstep=10,ystepsize=0.001, acqtime=1., numrois=2, shutter=True, align=False))`
