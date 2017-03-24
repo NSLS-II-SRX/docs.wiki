@@ -4,32 +4,32 @@ In the terminal window, type: `bsui`.
 ### How do I change energy?
 Changing energy at SRX requires a coordinated movement of our insertion device--an undulator--and our Si(111) double-crystal monochromator (DCM).  The photon energy is changed by typing the following at the ‘Bluesky’ prompt:
 
-`BlueSky@SRX [1]: energy.move(8)`
+    BlueSky@SRX [1]: energy.move(8)
 
-`BlueSky@SRX [2]: peakup_dcm()`
+    BlueSky@SRX [2]: peakup_dcm()
 
 ### How do I change the energy ROIs?
 
 ROIs for the SDD may be set in the GUI (Refer to the aquamarine box in the center of the SRX Home screen.) or on the command line:
 
-`BlueSky@SRX [1]: setroi(2,'Zn','ka1')`
+    BlueSky@SRX [1]: setroi(2,'Zn','ka1')
 
-ROI2 set for Zn-ka1 edge.
+    ROI2 set for Zn-ka1 edge.
 
 if no edge is specified, the highest energy edge accessible at the current energy is selected:
 
-`BlueSky@SRX [1]: energy.move(7300)`
+    BlueSky@SRX [1]: energy.move(7300)
 
-`BlueSky@SRX [1]: setroi(1,'Fe')`
+    BlueSky@SRX [1]: setroi(1,'Fe')
 
-ROI1 set for Fe-ka1 edge.
+    ROI1 set for Fe-ka1 edge.
 
 ### How do I launch an XRF map?
 **Method 1:**
 
 Use the following command with an appropriate starting point, step size, and number of steps for your sample.  Aliases and calculations are allowed in the intervals provided to the scan.
 
-`BlueSky@SRX [1]: RE(hf2dxrf(xstart=27.300, xstepsize=0.001, xnumstep=10, ystart=24.000, ystepsize=0.001, ynumstep=10, acqtime=1.0, numrois=3)`
+    BlueSky@SRX [1]: RE(hf2dxrf(xstart=27.300, xstepsize=0.001, xnumstep=10, ystart=24.000, ystepsize=0.001, ynumstep=10, acqtime=1.0, numrois=3)
 
 **Method 2:**
 
@@ -38,16 +38,16 @@ Enter your scan parameters in the CSS GUI (note: all checked scans will be execu
 
 and type:
 
-`BlueSky@SRX [1]: RE(hf2dxrf_ioc(numrois=3))`
+    BlueSky@SRX [1]: RE(hf2dxrf_ioc(numrois=3))
 
 ### How do I launch a XANES scan?
 **Method 1:**
 
 Use the following command with an appropriate energy range and increment for your sample.  Aliases and calculations are allowed in the intervals provided to the scan.
 
-`BlueSky@SRX [1]: Fe_K = 7112.0`
+    BlueSky@SRX [1]: Fe_K = 7112.0
 
-`BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1))`
+    BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1))
 
 **Method 2:**
 
@@ -56,7 +56,7 @@ Enter your scan parameters in the CSS GUI (note: all checked scans will be execu
 
 and type:
 
-`BlueSky@SRX [1]: RE(hfxanes_ioc(roinum=1))`
+    BlueSky@SRX [1]: RE(hfxanes_ioc(roinum=1))
 
 ### There is no signal.  What can I do?
 Make sure that the shutters are open.  Check the status of these on either the hutch or in the top right-hand corner of the SRX CSS Home screen.
@@ -64,17 +64,17 @@ Make sure that the shutters are open.  Check the status of these on either the h
 ### The signal is weak.  What can I do?
 Check the pointing of the x-ray beam entering the focusing mirrors:
 
-`BlueSky@SRX [1]: retune_undulator()`
+    BlueSky@SRX [1]: retune_undulator()
 
-`BlueSky@SRX [2]: peakup_dcm()`
+    BlueSky@SRX [2]: peakup_dcm()
 
 
 ### There is too much signal (The peak in the energy spectrum on the SDD is far above 10 000.).  What can I do?
 Use the ‘detune’ keyword:
 
-`BlueSky@SRX [1]: Fe_K = 7112.0`
+    BlueSky@SRX [1]: Fe_K = 7112.0
 
-`BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1, detune = 0.080))`
+    BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1, detune = 0.080))
 
 ### The sample stages are not reliable/take a very long time to settle into position.  What can I do?
 
