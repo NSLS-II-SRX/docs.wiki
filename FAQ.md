@@ -13,7 +13,6 @@ Changing energy at SRX requires a coordinated movement of our insertion device--
 ROIs for the SDD may be set in the GUI (Refer to the aquamarine box in the center of the SRX Home screen.) or on the command line:
 
     BlueSky@SRX [1]: setroi(2,'Zn','ka1')
-
     ROI2 set for Zn-ka1 edge.
 
 if no edge is specified, the highest energy edge accessible at the current energy is selected:
@@ -21,7 +20,6 @@ if no edge is specified, the highest energy edge accessible at the current energ
     BlueSky@SRX [1]: energy.move(7300)
 
     BlueSky@SRX [1]: setroi(1,'Fe')
-
     ROI1 set for Fe-ka1 edge.
 
 ### How do I launch an XRF map?
