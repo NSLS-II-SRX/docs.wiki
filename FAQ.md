@@ -17,9 +17,9 @@ ROIs for the SDD may be set in the GUI (Refer to the aquamarine box in the cente
 
 if no edge is specified, the highest energy edge accessible at the current energy is selected:
 
-    BlueSky@SRX [1]: energy.move(7300)
+    BlueSky@SRX [2]: energy.move(7300)
 
-    BlueSky@SRX [1]: setroi(1,'Fe')
+    BlueSky@SRX [3]: setroi(1,'Fe')
     ROI1 set for Fe-ka1 edge.
 
 ### How do I launch an XRF map?
