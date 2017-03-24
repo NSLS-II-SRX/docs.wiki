@@ -44,26 +44,28 @@ Enter the parameters for your scans here.  Each "checked" scan will run after th
 ## The Bluesky user interface at SRX
 ![bluesky screen shot with plots](https://github.com/NSLS-II-SRX/docs/blob/master/_static/bluesky-screenshot-example.png)
 
-Bluesky is a command-line-based user interface that we use to control our scans.  Basic usage can be seen above and on the FAQ page.  A history of all commands typed is maintained and can be accessed by using the 'up' arrow.  Command line completion can be accessed using the 'tab' key.  Typing a partial command followed by a '?' will provide help:
+Bluesky is a command-line-based user interface that we use to control our scans.  Scans will automatically pause when the x-ray beam becomes unavailable.  Basic usage can be seen above and on the FAQ page.  A history of all commands typed is maintained and can be accessed by using the 'up' arrow.  Command line completion can be accessed using the 'tab' key.  Typing a partial command followed by a '?' will provide help:
 
 `BlueSky@SRX [1]: RE(hfxanes_ioc?`
-Signature: hfxanes_ioc(waittime=None, samplename=None, filename=None, erange=[], estep=[], struck=True, align=False, harmonic=None, correct_c2_x=True, delaytime=0.0, detune=None, acqtime=None, roinum=1, shutter=True, fluor=True)
 
-Docstring:
+You may change the x-ray photon energy:
 
-invokes hf2dxrf repeatedly with parameters provided separately.
+`BlueSky@SRX [2]: energy.move(7.2)`
+`BlueSky@SRX [3]: energy.move(12000)`
+`BlueSky@SRX [4]: peakup_dcm()`
 
-    waittime                [sec]       time to wait between scans
+where the photon energy may be specified in either eV or keV.  When changing the energy by more than a few hundred eV, it is best practice to issue the 'peakup_dcm()' command, which automatically checks the trajectory of the x-rays coming into the D Hutch(This command will open the shutter and leave it open, so it is helpful to change the energy when looking at a non-radiation-sensitve portion of your sample.).  
 
-    shutter                 [bool]      scan controls shutter
+Scans are accomplished by passing a helper function to the "Run Engine":
 
-    struck                  [bool]      use scaler for I_0
+`BlueSky@SRX [5]: RE(hf2dxrf(xstart=25, xnumstep=10, xstepsize=0.001, ystart=20, ynumstep=10,ystepsize=0.001, acqtime=1., numrois=2, shutter=True, align=False))`
 
-    align                   [bool]      optimize beam location on each scan
+will perform 2D x-ray fluorescence mapping scan starting at X,Y=25.,20. with 121 points at 1 micron stepsize and 1 second dwell time per point.  'numrois' refers to the ROIs defined for the SDD as described above and indicates that one wishes to see the first two ROIs while the scan is progressing (All data will be saved and a more complete analysis, which does not rely upon these predetermined ROIs, can be done offline using pyxrf.)  The 'shutter' keyword instructs the Run Engine to open and close the shutter before and after the scan.  The 'align' keyword instructs the Run Engine to check the beam trajectory before the scan begins, which is especially useful when collecting an 'energy stack,' a collection of images of the same region on the sample with different incident photon energy (Note that the alignment will be performed with beam on the sample, which may be important if this is sensitive to radiation.).
 
-    roinum                  [1,2,3]     ROI number for data output
+Here is an example of a XANES scan:
 
-File:      ~/.ipython/profile_collection/startup/91-xanessetup-new.py
+`BlueSky@SRX [6]: FeK = 7112.`
 
-Type:      function
+`BlueSky@SRX [7]RE(xanes_plan(erange=[FeK-80, FeK-20, FeK+30, 7300], estep=[3,0.75,2], acqtime=1., roinum=2, samplename='My iron-containing sample', filename='Fe_smple_2sa3')`
 
+which simply passes the energy intervals that are to be scanned and their respective step sizes to the Run Engine.  Here, the 'roinum' keyword is important and the user must ensure that ROI referenced is properly selected for the SDD as described above.  Unlike the XRF scans, a XANES scan will automatically produce a text file that is ready to be loaded into Athena, so the 'filename' keyword should be meaningful and the 'samplename' keyword will be added as metadata to the text file.
