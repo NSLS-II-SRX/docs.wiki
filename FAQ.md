@@ -70,6 +70,6 @@ The raw data is collected and stored in the beamline database; however, user fri
 
 ### How do I analyze my data?
 
-For XRF data, we recommend the NSLS-II-develop package [pyXRF](https://github.com/NSLS-II/PyXRF).
+For XRF data, we recommend the NSLS-II-developed package [pyXRF](https://github.com/NSLS-II/PyXRF).
 
 The XANES/EXAFS text files that are produced at the beamline can be used with [Athena](https://bruceravel.github.io/demeter/) and [SIXPACK](https://www.sams-xrays.com/sixpack).
