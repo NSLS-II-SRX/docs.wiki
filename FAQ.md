@@ -60,3 +60,6 @@ Use the ‘detune’ keyword:
 
 `BlueSky@SRX [2]: RE(xanes_plan([Fe_K-100, Fe_K-20, Fe_K+50, Fe_K+150], [2.0,1.0,2.0], samplename='Fe Foil', filename='FeFoilStd',acqtime=1.0, roinum=1, detune = 0.080))`
 
+### Where is my data?
+The raw data is collected and stored in the beamline database; however, user friendly data should be found here:
+/nfs/xf05id1/userdata/<NSLS-II user cycle>/<SAF number>_<PI surname>.  For example, /nfs/xf05id1/userdata/2017_cycle1/301032_Thieme.
