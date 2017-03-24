@@ -53,7 +53,7 @@ Check the pointing of the x-ray beam entering the focusing mirrors:
 `BlueSky@SRX [2]: peakup_dcm()`
 
 
-### There is too much signal.  What can I do?
+### There is too much signal (The peak in the energy spectrum on the SDD is far above 10 000.).  What can I do?
 Use the ‘detune’ keyword:
 
 `BlueSky@SRX [1]: Fe_K = 7112.0`
@@ -62,4 +62,4 @@ Use the ‘detune’ keyword:
 
 ### Where is my data?
 The raw data is collected and stored in the beamline database; however, user friendly data should be found here:
-/nfs/xf05id1/userdata/<NSLS-II user cycle>/<SAF number>_<PI surname>.  For example, /nfs/xf05id1/userdata/2017_cycle1/301032_Thieme.
+`/nfs/xf05id1/userdata/<NSLS-II user cycle>/<SAF number>_<PI surname>`.  For example, `/nfs/xf05id1/userdata/2017_cycle1/301032_Thieme`.
