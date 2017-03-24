@@ -66,6 +66,6 @@ Here is an example of a XANES scan:
 
 `BlueSky@SRX [6]: FeK = 7112.`
 
-`BlueSky@SRX [7]RE(xanes_plan(erange=[FeK-80, FeK-20, FeK+30, 7300], estep=[3,0.75,2], acqtime=1., roinum=2, samplename='My iron-containing sample', filename='Fe_smple_2sa3'))`
+`BlueSky@SRX [7]: RE(xanes_plan(erange=[FeK-80, FeK-20, FeK+30, 7300], estep=[3,0.75,2], acqtime=1., roinum=2, samplename='My iron-containing sample', filename='Fe_smple_2sa3'))`
 
 which simply passes the energy intervals that are to be scanned and their respective step sizes to the Run Engine.  Here, the 'roinum' keyword is important and the user must ensure that ROI referenced is properly selected for the SDD as described above.  Unlike the XRF scans, a XANES scan will automatically produce a text file that is ready to be loaded into Athena, so the 'filename' keyword should be meaningful and the 'samplename' keyword will be added as metadata to the text file.
