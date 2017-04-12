@@ -86,11 +86,14 @@ The raw data is collected and stored in the beamline database; however, user fri
 **XRF**
 
 For XRF data, we recommend the NSLS-II-developed package [pyXRF](https://github.com/NSLS-II/PyXRF).  To prepare your data for this, navigate to your data directory and start an ipython session:
+
     cd /nfs/xf05id1/userdata/2017_cycle1/301032_Thieme
     source activate pyxrf
     ipython
     In [1]: from pyxrf.api import *
+
     In [2]: make_hdf(<scan number or uid>,file=<filename>)
+
 where the <scan number or uid> is the identifier reported earlier from Bluesky and <filename> is chosen by the user to have some special relationship to the data.
 
 The resulting HDF5 file can be loaded into pyXRF.
