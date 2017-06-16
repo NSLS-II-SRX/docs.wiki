@@ -19,24 +19,24 @@ We also provide commands to set the energy in a functional way, for example, to 
 
 If no element edge is specified, the command will print a list of the edges and return the highest-yield edge that is accessible at SRX:
 
-     BlueSky@SRX [6]: Fe_K=getbindingE('Fe')
+     BlueSky@SRX [4]: Fe_K=getbindingE('Fe')
      edge    energy [eV]     yield
      k        7112.00        0.355
      l1        846.10        0.001
      l2        721.10        0.0036
      l3        708.10        0.0063
 
-     BlueSky@SRX [7]: Fe_K
+     BlueSky@SRX [5]: Fe_K
      Out[7]: 7112.0
     
-     BlueSky@SRX [8]: U_L=getbindingE('U')
+     BlueSky@SRX [6]: U_L=getbindingE('U')
      edge    energy [eV]     yield
      k       115602.00        0.97
      l1      21758.00        0.168
      l2      20948.00        0.467
      l3      17168.00        0.489
 
-     BlueSky@SRX [9]: U_L
+     BlueSky@SRX [7]: U_L
      Out[12]: 17168.0
 
 
