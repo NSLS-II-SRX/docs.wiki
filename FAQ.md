@@ -10,34 +10,35 @@ Changing energy at SRX requires a coordinated movement of our insertion device--
 
 We also provide commands to set the energy in a functional way, for example, to set the energy to 300 eV above the Fe K edge:
 
-     BlueSky@SRX [1]: FeK=getbindingE('Fe','k')
+     BlueSky@SRX [1]: Fe_K=getbindingE('Fe','k')
      
-     BlueSky@SRX [2]: FeK
+     BlueSky@SRX [2]: Fe_K
      Out[5]: 7112.0
      
-     BlueSky@SRX [3]: energy.move(FeK+300);peakup_dcm()
+     BlueSky@SRX [3]: energy.move(Fe_K+300);peakup_dcm()
 
 If no element edge is specified, the command will print a list of the edges and return the highest-yield edge that is accessible at SRX:
 
-     BlueSky@SRX [6]: FeK=getbindingE('Fe')
+     BlueSky@SRX [6]: Fe_K=getbindingE('Fe')
      edge    energy [eV]     yield
      k        7112.00        0.355
      l1        846.10        0.001
      l2        721.10        0.0036
      l3        708.10        0.0063
 
-     BlueSky@SRX [7]: FeK
+     BlueSky@SRX [7]: Fe_K
      Out[7]: 7112.0
     
-     BlueSky@SRX [8]: UK=getbindingE('U')
+     BlueSky@SRX [8]: U_L=getbindingE('U')
      edge    energy [eV]     yield
      k       115602.00        0.97
      l1      21758.00        0.168
      l2      20948.00        0.467
      l3      17168.00        0.489
 
-     BlueSky@SRX [9]: UK
+     BlueSky@SRX [9]: U_L
      Out[12]: 17168.0
+
 
 ### How do I change the energy ROIs?
 
