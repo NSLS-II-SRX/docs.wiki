@@ -17,7 +17,7 @@ We also provide commands to set the energy in a functional way, for example, to 
      
      BlueSky@SRX [3]: energy.move(Fe_K+300);peakup_dcm()
 
-If no element edge is specified, the command will print a list of the edges and return the highest-yield edge that is accessible at SRX:
+Note that _energy.move()_ will accept the photon energy in either eV or keV.  If no element edge is specified, the command will print a list of the edges and return the highest-yield edge that is accessible at SRX:
 
      BlueSky@SRX [4]: Fe_K=getbindingE('Fe')
      edge    energy [eV]     yield
