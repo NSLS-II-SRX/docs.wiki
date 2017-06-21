@@ -70,6 +70,10 @@ and type:
 
     BlueSky@SRX [1]: RE(hf2dxrf_ioc(numrois=3))
 
+Scan parameters can be copied from within Bluesky.  To copy the parameters from Scan 1 into Scan 2:
+
+    BlueSky@SRX [1]: copyscanparam(1,2)
+
 ### How do I launch a XANES scan?
 **Method 1:**
 
@@ -87,6 +91,10 @@ Enter your scan parameters in the CSS GUI (note: all checked scans will be execu
 and type:
 
     BlueSky@SRX [1]: RE(hfxanes_ioc(roinum=1))
+
+Scan parameters can be copied from within Bluesky.  To copy the parameters from Scan 1 into Scan 2:
+
+    BlueSky@SRX [1]: copyscanparam(1,2)
 
 ### There is no signal.  What can I do?
 Make sure that the shutters are open.  Check the status of these on either the hutch or in the top right-hand corner of the SRX CSS Home screen.
