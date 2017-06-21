@@ -13,11 +13,11 @@ We also provide commands to set the energy in a functional way, for example, to 
      BlueSky@SRX [1]: Fe_K=getbindingE('Fe','k')
      
      BlueSky@SRX [2]: Fe_K
-     Out[5]: 7112.0
+     Out[2]: 7112.0
      
      BlueSky@SRX [3]: energy.move(Fe_K+300);peakup_dcm()
 
-Note that _energy.move()_ will accept the photon energy in either eV or keV.  If no element edge is specified, the command will print a list of the edges and return the highest-yield edge that is accessible at SRX:
+(Note that `energy.move(<E>)` will accept the photon energy, E, in either eV or keV.)  If no element edge is specified, `getbindingE()` will print a list of the edges and return the highest-yield edge that is accessible at SRX:
 
      BlueSky@SRX [4]: Fe_K=getbindingE('Fe')
      edge    energy [eV]     yield
@@ -27,7 +27,7 @@ Note that _energy.move()_ will accept the photon energy in either eV or keV.  If
      l3        708.10        0.0063
 
      BlueSky@SRX [5]: Fe_K
-     Out[7]: 7112.0
+     Out[5]: 7112.0
     
      BlueSky@SRX [6]: U_L=getbindingE('U')
      edge    energy [eV]     yield
@@ -37,7 +37,7 @@ Note that _energy.move()_ will accept the photon energy in either eV or keV.  If
      l3      17168.00        0.489
 
      BlueSky@SRX [7]: U_L
-     Out[12]: 17168.0
+     Out[7]: 17168.0
 
 
 ### How do I change the energy ROIs?
