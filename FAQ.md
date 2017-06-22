@@ -118,7 +118,7 @@ Use the ‘detune’ keyword:
 
 The cryocooler will automatically refill once every 8-10 hours.  All scans will automatically pause and wait for the beam conditions to return to normal.  In some cases, this pause may interfere with time-resolved measurements or, through the cooling of the monochromator mechanics, energy scans.  If this is a concern, the cryocooler can be triggered manually, assuring that it will not refill for 8-10 hours.  To do this, issue the following command:
 
-   BlueSky@SRX [1]: cryofill()
+    BlueSky@SRX [1]: cryofill()
 
 ### The sample stages are not reliable/take a very long time to settle into position.  What can I do?
 
